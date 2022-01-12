@@ -8,3 +8,9 @@ sudo apt dist-upgrade
 ```sh
 gem update --system
 ```
+
+3. rbenvのpull
+```sh
+git -C "$(brew --repo homebrew/core)" fetch --unshallow
+cd /home/kabenaka/.anyenv/envs/rbenv/plugins/ruby-build && git pull && cd -
+```
