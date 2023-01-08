@@ -20,5 +20,5 @@
 - ショートカットから「Docker Desktop」を起動する。
 <img width="237" alt="image" src="https://user-images.githubusercontent.com/42519576/211204801-c0dca807-f9ed-4147-b204-7e41f7122b79.png">
 
-- WSL2のインストールをするように言われるので、実施する。(PC再起動が走るので注意)
+- WSL2のインストールをするように言われるので、WSL2カーネルを指定の方法でインストールする。インストール後、「Restart」をクリックする(PC再起動が走るので注意)。
 <img width="956" alt="image" src="https://user-images.githubusercontent.com/42519576/211204971-c853e0ce-87b9-4eba-b6fd-503107d9a146.png">
