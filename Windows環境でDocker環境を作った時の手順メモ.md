@@ -16,3 +16,6 @@
 
 - タスクマネージャーを起動して、「Docker Desktop Service」が動いていることを確認する。
 <img width="555" alt="image" src="https://user-images.githubusercontent.com/42519576/211204538-4b776fa2-238a-4efd-b0de-0f4facab7647.png">
+
+- ショートカットから「Docker Desktop」を起動する。
+<img width="237" alt="image" src="https://user-images.githubusercontent.com/42519576/211204801-c0dca807-f9ed-4147-b204-7e41f7122b79.png">
