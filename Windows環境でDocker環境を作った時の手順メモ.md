@@ -1,3 +1,11 @@
+# DockerをWindows環境上に構築
+## 前提条件
+### 必要なミドルウェア
+- Windows 11 Home
+- Docker Desktop
+
+# 実施
+## Dockerをインストールする。
 - [Docker Desktopのダウンロードページ](https://docs.docker.com/desktop/install/windows-install/)より、インストーラーをダウンロード。
 -  インストーラーを実行する。
 -  インストールが完了したらこのような画面が表示されるので、「Close and restart」をクリックする。(PC再起動が走るので注意)
@@ -5,3 +13,6 @@
 
 - Dockerの規約同意ページが表示されるので、「Accept」をクリック。
 <img width="605" alt="image" src="https://user-images.githubusercontent.com/42519576/211204337-a7485bb8-d22e-4b64-894b-fdb49688d1b1.png">
+
+- タスクマネージャーを起動して、「Docker Desktop Service」が動いていることを確認する。
+<img width="555" alt="image" src="https://user-images.githubusercontent.com/42519576/211204538-4b776fa2-238a-4efd-b0de-0f4facab7647.png">
